@@ -1,0 +1,45 @@
+The Scratch Addons extension is a browser extension, that adds many tweaks for Scratch to choose from. Scratch Nitro extension is going to be similar to Scratch Addons, but without the option to choose the addons.<sup>[1]</sup>
+## Contributors
+Scratch Addons has the following contributors:
+* WorldLanguages
+* apple502j
+* GrahamSH-LLK
+* TheColaber
+* mxmou
+* Hans5958
+* GarboMuffin
+* BoomerScratch
+* jeffalo
+* tb148
+* ZenithRogue
+* GDUcrash
+* RedGuy12
+* pufferfish101007
+* Explosion-Scratch
+* griffpatch
+* lisa-wolfgang
+* easrng
+* NoobTracker
+* towerofnix
+* lucasBent
+* Daniel4-Scratch
+* SheepTester
+* lholliger
+* Mast3rGenius
+* FunctionalMetatable
+* scratchusernamemrtbts
+* Ezlambry
+* Secret-chest
+* RustingRobot
+* Geotale
+* Purple-Hacker
+* Sly-Little-Fox
+* ErrorGamer2000
+* summerscar
+* codacy-badger
+* Chikorita-Lover
+* Tacodude7729
+* 8bitjake
+* qucchia
+## References
+1. https://scratchnitro.proboards.com/post/187/thread Marc92020: "I was thinking about Scratch Addons and how it adds cool stuff to Scratch. And Scratch Nitro also adds cool stuff."

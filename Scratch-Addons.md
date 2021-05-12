@@ -1,4 +1,4 @@
-The Scratch Addons extension is a browser extension, that adds many tweaks for Scratch to choose from. Scratch Nitro extension is going to be similar to Scratch Addons, but without the option to choose the addons.<sup>[1]</sup>
+The Scratch Addons extension is a browser extension, that adds many tweaks for Scratch to choose from. Scratch Nitro extension is going to be similar to Scratch Addons, but without the option to choose the addons.<sup>[[1]](https://github.com/ScratchNitro/Scratch-Nitro/wiki/Scratch-Addons#references)</sup>
 ## Contributors
 Scratch Addons has the following contributors:
 * WorldLanguages
